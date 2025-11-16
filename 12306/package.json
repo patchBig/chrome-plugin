@@ -1,0 +1,27 @@
+{
+  "name": "12306-ticket-helper",
+  "version": "1.0.0",
+  "description": "12306 抢票助手 Chrome Extension",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build -- --watch",
+    "build": "npm run build:content && npm run build:background && npm run copy:static",
+    "build:content": "vite build --config vite.config.content.ts",
+    "build:background": "vite build --config vite.config.background.ts",
+    "copy:static": "node scripts/copy-static.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.254",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
+

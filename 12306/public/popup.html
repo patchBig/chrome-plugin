@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12306 抢票助手</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="popup-container">
+    <div id="loading">
+      <div class="spinner"></div>
+      <p>检查页面...</p>
+    </div>
+    
+    <div id="wrong-domain" style="display: none;">
+      <div class="icon">⚠️</div>
+      <h2>域名限制</h2>
+      <p class="message">此扩展仅在以下页面可用：</p>
+      <div class="domain-box" id="target-domain-link" style="cursor: pointer;">
+        https://kyfw.12306.cn/
+      </div>
+      <p class="hint">点击上方链接可快速打开目标页面</p>
+    </div>
+
+    <div id="correct-domain" style="display: none;">
+      <div class="icon">❌</div>
+      <h2>加载失败</h2>
+      <p class="message">侧边栏加载失败，请刷新页面后重试</p>
+      <p class="hint">如果问题持续，请在 chrome://extensions/ 重新加载扩展</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+

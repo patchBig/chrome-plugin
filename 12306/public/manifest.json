@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "12306 抢票助手",
+  "version": "1.0.0",
+  "description": "自动监控并抢购 12306 火车票",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage", "scripting", "tabs"],
+  "host_permissions": ["https://kyfw.12306.cn/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://kyfw.12306.cn/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_popup": "popup.html"
+  }
+}
+
